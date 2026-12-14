@@ -1,0 +1,75 @@
+{% extends "base.html" %}
+
+{% block title %}
+
+Edit Student
+
+{% endblock %}
+
+
+{% block content %}
+
+<div class="form-card">
+
+    <h1>Update Student</h1>
+
+
+    <form method="POST">
+
+
+        <label>Name</label>
+
+        <input
+            type="text"
+            name="name"
+            value="{{ student.name }}"
+            maxlength="100"
+            required
+        >
+
+
+        <label>Email</label>
+
+        <input
+            type="email"
+            name="email"
+            value="{{ student.email }}"
+            maxlength="100"
+            required
+        >
+
+
+        <label>Course</label>
+
+        <input
+            type="text"
+            name="course"
+            value="{{ student.course }}"
+            maxlength="100"
+            required
+        >
+
+
+        <div class="form-actions">
+
+            <button class="button" type="submit">
+
+                Update Student
+
+            </button>
+
+
+            <a class="button secondary"
+               href="{{ url_for('index') }}">
+
+                Cancel
+
+            </a>
+
+        </div>
+
+    </form>
+
+</div>
+
+{% endblock %}

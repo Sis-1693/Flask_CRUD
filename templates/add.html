@@ -1,0 +1,72 @@
+{% extends "base.html" %}
+
+{% block title %}
+
+Add Student
+
+{% endblock %}
+
+
+{% block content %}
+
+<div class="form-card">
+
+    <h1>Add New Student</h1>
+
+
+    <form method="POST">
+
+
+        <label>Name</label>
+
+        <input
+            type="text"
+            name="name"
+            maxlength="100"
+            required
+        >
+
+
+        <label>Email</label>
+
+        <input
+            type="email"
+            name="email"
+            maxlength="100"
+            required
+        >
+
+
+        <label>Course</label>
+
+        <input
+            type="text"
+            name="course"
+            maxlength="100"
+            required
+        >
+
+
+        <div class="form-actions">
+
+            <button class="button" type="submit">
+
+                Save Student
+
+            </button>
+
+
+            <a class="button secondary"
+               href="{{ url_for('index') }}">
+
+                Cancel
+
+            </a>
+
+        </div>
+
+    </form>
+
+</div>
+
+{% endblock %}
